@@ -1,0 +1,1 @@
+This project analyzes a wine dataset to explore patterns, trends, and relationships in wine quality and characteristics. Using Python, Pandas, Matplotlib, and Seaborn, the analysis includes data cleaning, visualization, and basic statistical insights. The goal is to understand the factors affecting wine quality and provide actionable insights.
